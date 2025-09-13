@@ -1,0 +1,699 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.7.0",
+  "name": "w2",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 11858395933373486338,
+    "filename": "w2.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 711.5800439453126,
+            "r": 499.923,
+            "b": 669.5800439453126,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "Tenali Rama, a clever poet and advisor in the court of King Krishnadevaraya of the Vijayanagara Empire, was known for intelligence and humor . courtiers or solving difficult problems for the king . One of his most famous stories is \"The",
+      "text": "Tenali Rama, a clever poet and advisor in the court of King Krishnadevaraya of the Vijayanagara Empire, was known for intelligence and humor . courtiers or solving difficult problems for the king . One of his most famous stories is \"The"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 500.08604394531255,
+            "r": 508.164,
+            "b": 435.30304394531254,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "The king, missing some brinjals, grew suspicious. A jealous courtier informed the court and questioned them. Tenali denied any knowledge of the theft, but the king asked his young son what he had for dinner the night before.",
+      "text": "The king, missing some brinjals, grew suspicious. A jealous courtier informed the court and questioned them. Tenali denied any knowledge of the theft, but the king asked his young son what he had for dinner the night before."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.024,
+            "t": 696.1000439453126,
+            "r": 526.104,
+            "b": 471.3230439453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            588
+          ]
+        }
+      ],
+      "orig": "His stories often feature him outsmarting jealous Thieves and the Well\". The secret recipe King Krishnadevaraya enjoyed a special brinjal (eggplant) curry made in his royal kitchen. When Tenali Rama's wife heard about the dish, she asked her husband to bring some brinjals so she could cook it for him. Tenali, knowing the king guarded his brinjal garden, decided to secretly take some. He and his wife prepared the curry and enjoyed it, but the aroma spread throughout their house. The king's interrogation king that Tenali might have stolen them. The king summoned Tenali and his son to",
+      "text": "His stories often feature him outsmarting jealous Thieves and the Well\". The secret recipe King Krishnadevaraya enjoyed a special brinjal (eggplant) curry made in his royal kitchen. When Tenali Rama's wife heard about the dish, she asked her husband to bring some brinjals so she could cook it for him. Tenali, knowing the king guarded his brinjal garden, decided to secretly take some. He and his wife prepared the curry and enjoyed it, but the aroma spread throughout their house. The king's interrogation king that Tenali might have stolen them. The king summoned Tenali and his son to"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.024,
+            "t": 236.90004394531252,
+            "r": 403.845,
+            "b": 225.86004394531255,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "I am interested in learning stories and wisdom based characters in history",
+      "text": "I am interested in learning stories and wisdom based characters in history"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 149.66666666666669,
+            "t": 745.2533772786459,
+            "r": 332.6666666666667,
+            "b": 698.9200439453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Tenali Rama and the Thieves",
+      "text": "Tenali Rama and the Thieves",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 107.33333333333334,
+            "t": 699.5867106119792,
+            "r": 393.3333333333333,
+            "b": 645.9200439453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "One hot summer; thc Kingdom of Vijayanagar was plagued by thieves. Everyone in the cities and the countryside WUS about the problen: talking",
+      "text": "One hot summer; thc Kingdom of Vijayanagar was plagued by thieves. Everyone in the cities and the countryside WUS about the problen: talking"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 97.0,
+            "t": 618.9200439453125,
+            "r": 405.3333333333333,
+            "b": 556.9200439453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            170
+          ]
+        }
+      ],
+      "orig": "One as Rama was getting ready for bed, he saw something move in the bushes outside his window The thieves! He called out to his wife and whispered to her his plan. night,",
+      "text": "One as Rama was getting ready for bed, he saw something move in the bushes outside his window The thieves! He called out to his wife and whispered to her his plan. night,"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 101.33333333333334,
+            "t": 556.2533772786459,
+            "r": 399.6666666666667,
+            "b": 482.5867106119792,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "little while later; Tenali Ramna said loudly; \"There have been a lot of robberies in the [fcar for put them all in this trunk. Help me carry it into the We will put ic in the well, where no one find it city have garden. will",
+      "text": "little while later; Tenali Ramna said loudly; \"There have been a lot of robberies in the [fcar for put them all in this trunk. Help me carry it into the We will put ic in the well, where no one find it city have garden. will"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 91.33333333333333,
+            "t": 478.5867106119792,
+            "r": 410.0,
+            "b": 420.5867106119792,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            191
+          ]
+        }
+      ],
+      "orig": "The thieves watched from the bushes as Rama and his wife the trunk the and threw it down the well-Then returned to the house and closed all che doors and windows. pulled heavy ulong path they",
+      "text": "The thieves watched from the bushes as Rama and his wife the trunk the and threw it down the well-Then returned to the house and closed all che doors and windows. pulled heavy ulong path they"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 247.66666666666666,
+            "t": 274.58671061197924,
+            "r": 268.0,
+            "b": 259.58671061197913,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "12",
+      "text": "12"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 402.88704394531254,
+            "r": 507.945,
+            "b": 291.10504394531256,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            679
+          ]
+        }
+      ],
+      "orig": "Tenali Ramakrishna was appointed as an advisor and poet in the court of King Krishnadevaraya. He earned the title \"Vikatakavi\" (jester poet) due to his sharp wit and humour. He was one of the Ashtadiggajas, a group of eight celebrated poets in the Vijayanagara court, and became an important figure in Krishnadevaraya's administration, assisting the king in various matters. [4] He was very close to the royal family and Prime Minister Timmarusu. Folk tales of Tenali Rama with Krishnadevaraya are popular in India depicting his witty tales and his friendly rivalry with the very knowledgeable Royal Priest Venkata Tathacharya due to undisciplined and lazy nature of Ramakrishna.",
+      "text": "Tenali Ramakrishna was appointed as an advisor and poet in the court of King Krishnadevaraya. He earned the title \"Vikatakavi\" (jester poet) due to his sharp wit and humour. He was one of the Ashtadiggajas, a group of eight celebrated poets in the Vijayanagara court, and became an important figure in Krishnadevaraya's administration, assisting the king in various matters. [4] He was very close to the royal family and Prime Minister Timmarusu. Folk tales of Tenali Rama with Krishnadevaraya are popular in India depicting his witty tales and his friendly rivalry with the very knowledgeable Royal Priest Venkata Tathacharya due to undisciplined and lazy nature of Ramakrishna."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.024,
+            "t": 271.93704394531255,
+            "r": 525.602,
+            "b": 218.35504394531256,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "Tenali Ramakrishna is believed to have died in 1528 due to a snakebite, a year before the death of Krishnadevaraya. Although historical records of his final years are scarce, he is said to have played a significant role in assisting Krishnadevaraya in state matters and was regarded as the king's close friend",
+      "text": "Tenali Ramakrishna is believed to have died in 1528 due to a snakebite, a year before the death of Krishnadevaraya. Although historical records of his final years are scarce, he is said to have played a significant role in assisting Krishnadevaraya in state matters and was regarded as the king's close friend"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 112.33333333333334,
+            "t": 744.9200439453125,
+            "r": 257.66666666666663,
+            "b": 724.2533772786459,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "The GoLden Mangoes",
+      "text": "The GoLden Mangoes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 99.33333333333334,
+            "t": 722.5867106119791,
+            "r": 265.0,
+            "b": 672.5867106119792,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            187
+          ]
+        }
+      ],
+      "orig": "Fing Krishnadevaraya' s mother was a pious K woman. She had visited many places of pilgrimage and performed many holy ceremonies during her life time. The loved his mother very much. king",
+      "text": "Fing Krishnadevaraya' s mother was a pious K woman. She had visited many places of pilgrimage and performed many holy ceremonies during her life time. The loved his mother very much. king"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 99.33333333333334,
+            "t": 673.2533772786458,
+            "r": 268.0,
+            "b": 633.9200439453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "When she fell sick the king ordered the best doctors in the city for her. But alas! She was very old. The medicines did not help and she eventually passed away",
+      "text": "When she fell sick the king ordered the best doctors in the city for her. But alas! She was very old. The medicines did not help and she eventually passed away"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 100.0,
+            "t": 633.9200439453125,
+            "r": 264.0,
+            "b": 584.6449687003843,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            234
+          ]
+        }
+      ],
+      "orig": "The king' s mother; while she was sick in bed had asked for mangoes. But before the could arrange for it, she had left him forever: This saddened the as he often lamented for not able to fulfill his mother's last wish. king king being",
+      "text": "The king' s mother; while she was sick in bed had asked for mangoes. But before the could arrange for it, she had left him forever: This saddened the as he often lamented for not able to fulfill his mother's last wish. king king being"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 99.0,
+            "t": 585.9200439453125,
+            "r": 264.66666666666663,
+            "b": 507.2533772786458,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            342
+          ]
+        }
+      ],
+      "orig": "The priests who were invited to perform her last rites came to know of this incident. decided to trick the of some said \"Your majesty; your mother in her last had wanted to taste sweet mangoes. But the wish was left unfulfilled. Therefore, for the peace of her spirit; you must donate golden mangoes to some priests: They gold. king They days",
+      "text": "The priests who were invited to perform her last rites came to know of this incident. decided to trick the of some said \"Your majesty; your mother in her last had wanted to taste sweet mangoes. But the wish was left unfulfilled. Therefore, for the peace of her spirit; you must donate golden mangoes to some priests: They gold. king They days"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 99.66666666666666,
+            "t": 507.2533772786458,
+            "r": 265.66666666666663,
+            "b": 467.2533772786458,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "The king believed the priests and readily agreed. He ordered for mangoes made from solid and offered it to the priests. The priests were happy that their plan had worked. ten gold They",
+      "text": "The king believed the priests and readily agreed. He ordered for mangoes made from solid and offered it to the priests. The priests were happy that their plan had worked. ten gold They"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        }
+      ],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 70.67948150634766,
+            "t": 767.6861801147461,
+            "r": 437.7646179199219,
+            "b": 238.881591796875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [
+        {
+          "$ref": "#/texts/3"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 75.4563980102539,
+            "t": 464.03558349609375,
+            "r": 92.93937683105469,
+            "b": 446.0316162109375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 296.07635498046875,
+            "t": 770.8344421386719,
+            "r": 523.268310546875,
+            "b": 441.6617126464844,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.3200073242188,
+        "height": 841.9200439453125
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.3200073242188,
+        "height": 841.9200439453125
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.3200073242188,
+        "height": 841.9200439453125
+      },
+      "page_no": 3
+    }
+  }
+}

@@ -20,6 +20,10 @@ class OpenAITokenizerWrapper(PreTrainedTokenizerBase):
         super().__init__(model_max_length=max_length, **kwargs)
         self.tokenizer = get_encoding(model_name)
         self._vocab_size = self.tokenizer.max_token_value
+        
+    def __len__(self) -> int:
+        """Return vocab size so HybridChunker doesn't blow up."""
+        return self.vocab_size
 
     def tokenize(self, text: str, **kwargs) -> List[str]:
         """Main method used by HybridChunker."""
